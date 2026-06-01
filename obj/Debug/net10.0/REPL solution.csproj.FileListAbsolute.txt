@@ -1,0 +1,205 @@
+C:\.net\REPL solution\bin\Debug\net10.0\appsettings.Development.json
+C:\.net\REPL solution\bin\Debug\net10.0\appsettings.json
+C:\.net\REPL solution\bin\Debug\net10.0\REPL solution.staticwebassets.runtime.json
+C:\.net\REPL solution\bin\Debug\net10.0\REPL solution.staticwebassets.endpoints.json
+C:\.net\REPL solution\bin\Debug\net10.0\REPL solution.exe
+C:\.net\REPL solution\bin\Debug\net10.0\REPL solution.deps.json
+C:\.net\REPL solution\bin\Debug\net10.0\REPL solution.runtimeconfig.json
+C:\.net\REPL solution\bin\Debug\net10.0\REPL solution.dll
+C:\.net\REPL solution\bin\Debug\net10.0\REPL solution.pdb
+C:\.net\REPL solution\bin\Debug\net10.0\Azure.Core.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Azure.Identity.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Humanizer.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\.net\REPL solution\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.CodeDom.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Memory.Data.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Runtime.Caching.dll
+C:\.net\REPL solution\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\.net\REPL solution\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\.net\REPL solution\bin\Debug\net10.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\.net\REPL solution\bin\Debug\net10.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\.net\REPL solution\bin\Debug\net10.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\.net\REPL solution\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\.net\REPL solution\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\.net\REPL solution\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\.net\REPL solution\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.csproj.AssemblyReference.cache
+C:\.net\REPL solution\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.GeneratedMSBuildEditorConfig.editorconfig
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.AssemblyInfoInputs.cache
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.AssemblyInfo.cs
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.csproj.CoreCompileInputs.cache
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.MvcApplicationPartsAssemblyInfo.cache
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.RazorAssemblyInfo.cache
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.RazorAssemblyInfo.cs
+C:\.net\REPL solution\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\.net\REPL solution\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\.net\REPL solution\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\.net\REPL solution\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\.net\REPL solution\obj\Debug\net10.0\scopedcss\bundle\REPL solution.styles.css
+C:\.net\REPL solution\obj\Debug\net10.0\scopedcss\projectbundle\REPL solution.bundle.scp.css
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\iqi79x3xfi-{0}-ttvcsy89vd-ttvcsy89vd.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\c609qofin3-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\38b8gkdbrz-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\eq9fg5pjjj-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\o435e3s2qf-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\8vs92yahrp-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\g12n1kztir-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\ctyljpzqzq-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\9vb8r4ylgr-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\dt0mrs5w1q-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\46rbw1kqc0-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\2lo63ia4u2-{0}-ub07r2b239-ub07r2b239.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\nfzef9cxj4-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\cur93gop94-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\39sz25ms2j-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\1a20c62ars-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\17a1w4lxkz-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\7a24n5nz6b-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\topog2kthc-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\a73noee1u4-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\zyz6wkee7e-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\4hkihbpbem-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\d97ekxsy6v-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\38aq93zztq-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\1c6thneqft-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\i3rc5813nt-{0}-06098lyss8-06098lyss8.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\du66okb4ql-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\epu6e9tf1s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\yhdg9fwfyc-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\4tncrp2iaw-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\q7ds2f8kuh-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\5r2yx875mj-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\9lpc0lc07f-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\1jyt74qhmr-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\ooatfq5fbt-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\bo1t0lvg91-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\ja4bofpt9h-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\9x88ko9kwp-{0}-493y06b0oq-493y06b0oq.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\rqwjpnh0tr-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\8xdctnpyjx-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\6mln8btr0k-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\foxdhsk48u-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\2z1bc016rj-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\2rtpegqdyb-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\etlaobussu-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\8ahhy2bryv-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\zpqo28fd89-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\kpxpeh0c5e-{0}-47otxtyo56-47otxtyo56.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\btky7prr4u-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\74pphynvt9-{0}-356vix0kms-356vix0kms.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\vr05t37aw8-{0}-83jwlth58m-83jwlth58m.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\kdkxbw1s0a-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\2v5lj7iwin-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\p6gkbreutn-{0}-ag7o75518u-ag7o75518u.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\u033yvj645-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\5e8ycoek77-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\4ga7l02ww1-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\8vkhq7kbyy-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\kght8l8zy8-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\3zekofvgky-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\rnpdifhspn-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\jnn4waquml-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\ffcs8kyvlo-{0}-60sbyf7kph-60sbyf7kph.gz
+C:\.net\REPL solution\obj\Debug\net10.0\compressed\fvjog1kwg7-{0}-60sbyf7kph-60sbyf7kph.gz
+C:\.net\REPL solution\obj\Debug\net10.0\staticwebassets.build.json
+C:\.net\REPL solution\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\.net\REPL solution\obj\Debug\net10.0\staticwebassets.development.json
+C:\.net\REPL solution\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\.net\REPL solution\obj\Debug\net10.0\swae.build.ex.cache
+C:\.net\REPL solution\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\.net\REPL solution\obj\Debug\net10.0\REPL sol.1F78FE7E.Up2Date
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.dll
+C:\.net\REPL solution\obj\Debug\net10.0\refint\REPL solution.dll
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.pdb
+C:\.net\REPL solution\obj\Debug\net10.0\REPL solution.genruntimeconfig.cache
+C:\.net\REPL solution\obj\Debug\net10.0\ref\REPL solution.dll
