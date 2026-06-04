@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using REPL_solution.Models;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using REPL_solution.Data;
-using Microsoft.AspNetCore.Http;
+using REPL_solution.Models;
 
 namespace REPL_solution.Controllers
 {
@@ -25,23 +25,44 @@ namespace REPL_solution.Controllers
         {
             var category = _db.Categories.FirstOrDefault(x => x.Id == id);
 
-            if (category == null)
-            {
-                return NotFound();
-            }
+            var children = _db.Categories
+                .Where(x => x.ParentId == id)
+                .ToList();
+            Console.WriteLine($"Children Count = {children.Count}");
+
+            @ViewBag.Children = children;
 
             return View(category);
         }
 
         public IActionResult Create()
         {
+            ViewBag.objCategoryList = new SelectList(
+                _db.Categories.ToList(),
+                "Id",
+                "Name"
+            );
+
             return View();
         }
 
         [HttpPost]
+        [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(Category obj, IFormFile imageFile)
         {
-            if (ModelState.IsValid)
+            Console.WriteLine("POST HIT");
+            if (!ModelState.IsValid)
+            {
+                ViewBag.objCategoryList = new SelectList(
+                    _db.Categories.ToList(),
+                    "Id",
+                    "Name"
+                );
+
+                return View(obj);
+            }
+
+            try
             {
                 if (imageFile != null && imageFile.Length > 0)
                 {
@@ -53,7 +74,7 @@ namespace REPL_solution.Controllers
                     }
 
                     string fileName = Guid.NewGuid().ToString() +
-                              Path.GetExtension(imageFile.FileName);
+                                      Path.GetExtension(imageFile.FileName);
 
                     string filePath = Path.Combine(uploadsFolder, fileName);
 
@@ -66,16 +87,27 @@ namespace REPL_solution.Controllers
                 }
 
                 _db.Categories.Add(obj);
-                _db.SaveChanges();
+                var result = _db.SaveChanges();
+
+                Console.WriteLine("Rows saved: " + result);
 
                 TempData["success"] = "Category created successfully";
 
                 return RedirectToAction("Index");
             }
+            catch (Exception ex)
+            {
+                Console.WriteLine(ex.Message);
+                TempData["error"] = ex.Message;
 
-            TempData["error"] = "Something went wrong";
+                ViewBag.objCategoryList = new SelectList(
+                    _db.Categories.ToList(),
+                    "Id",
+                    "Name"
+                );
 
-            return View(obj);
+                return View(obj);
+            }
         }
         [HttpGet]
         public IActionResult Edit(int? id)
@@ -116,7 +148,7 @@ namespace REPL_solution.Controllers
             }
             if (file != null && file.Length > 0)
             {
-                string uploadsFolder = Path.Combine(_webHostEnvironment.WebRootPath, "images", "categories");
+                string uploadsFolder = Path.Combine(_webHostEnvironment.WebRootPath, "images");
 
                 if (!Directory.Exists(uploadsFolder))
                 {
@@ -128,7 +160,7 @@ namespace REPL_solution.Controllers
                 {
                     string oldImagePath = Path.Combine(
                         _webHostEnvironment.WebRootPath,
-                        categoryFromDb.ImagePath.TrimStart('\\', '/'));
+                        categoryFromDb.ImagePath.TrimStart('/'));
 
                     if (System.IO.File.Exists(oldImagePath))
                     {
@@ -144,11 +176,13 @@ namespace REPL_solution.Controllers
                     file.CopyTo(stream);
                 }
 
-                categoryFromDb.ImagePath = $"/images/categories/{fileName}";
+                categoryFromDb.ImagePath = $"/images/{fileName}";
             }
 
             categoryFromDb.Name = obj.Name; // update only required fields
             categoryFromDb.Description = obj.Description;
+            categoryFromDb.ParentId = obj.ParentId;
+
 
             _db.SaveChanges();
 

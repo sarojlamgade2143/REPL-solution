@@ -1,11 +1,99 @@
 ﻿@model REPL_solution.Models.Category
 
-<h1>Detail</h1>
+@* <h1>Detail</h1>
 
 <div class="container">
-    <div class="row g-4">
-        <p>Name: @Model.Name</p>
-        <p>Description: @Model.Description</p>
-        <p><img src="@Model.ImagePath" alt="Category Image" class="img-fluid" style="height: 150px; width: 120px;" /></p>
-    </div>
+	<div class="row g-4">
+
+		@if (!string.IsNullOrEmpty(Model.ImagePath))
+		{
+			<img src="@Model.ImagePath"
+				 alt="Category Image"
+				 class="img-fluid"
+				 style="height: 150px; width: 120px; margin: 0 auto; display: block;" />
+		}
+		<p class=" ">Name:</strong> @Model.Name</p>
+		<p><strong>Description:</strong> @Model.Description</p>
+
+		<!-- 👇 CHILD CATEGORIES -->
+		<div class="mt-3">
+			<h6>Sub Categories:</h6>
+
+			@if (Model.Children != null && Model.Children.Any())
+			{
+				@foreach (var child in Model.Children)
+				{
+					<div class="border rounded p-1 mt-1 bg-light">
+						@child.Name
+					</div>
+				}
+			}
+			else
+			{
+				<p>No Sub Categories</p>
+			}
+		</div>
+
+	</div>
+</div> *@
+
+
+
+<h2>Categories</h2>
+<div class="container">
+	<div class="row g-4">
+			<div class="col-4">
+				<div class="card shadow h-100">
+
+					<div class="card-body">
+
+					@if (!string.IsNullOrEmpty(Model.ImagePath))
+					{
+						<img src="@Model.ImagePath"
+							 alt="Category Image"
+							 class="img-fluid"
+							 style="height: 150px;width:150px;margin: 0 auto; display: block;" />
+					} 
+					<p class=" ">Name:</strong> @Model.Name</p>
+					<p><strong>Description:</strong> @Model.Description</p>
+
+					</div>
+				</div>
+			</div>
+		}
+
+	</div>
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-4">
+				<div class="card shadow h-100">
+
+					<div class="card-body">
+
+						<!-- 👇 CHILD CATEGORIES -->
+						<div class="mt-3">
+							<h6>Sub Categories:</h6>
+
+							@if (Model.Children != null && Model.Children.Any())
+							{
+								@foreach (var child in Model.Children)
+								{
+									<div class="border rounded p-1 mt-1 bg-light">
+										@child.Name
+									</div>
+								}
+							}
+							else
+							{
+								<p>No Sub Categories</p>
+							}
+						</div>
+
+					</div>
+				</div>
+			</div>
+			}
+
+		</div>
+	</div>
 </div>

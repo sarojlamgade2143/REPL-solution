@@ -5,6 +5,9 @@
 		<div class="col-md-6">
 			<div class="card shadow">
 				<div class="card-body">
+					<!-- VALIDATION -->
+					<div asp-validation-summary="All" class="text-danger"></div>
+
 
 					<form asp-controller="Category" asp-action="Create" enctype="multipart/form-data"
 						  method="post">
@@ -24,14 +27,33 @@
 								<label asp-for="Description"></label>
 								<input asp-for="Description" class=" form-control" />
 							</div>
+
+							<!-- Parent Category (NEW IMPORTANT PART) -->
+							<div class="mb-3">
+								<label asp-for="ParentId">Parent Category</label>
+								<select asp-for="ParentId" class="form-control"
+										asp-items="ViewBag.objCategoryList">
+									<option value="">-- Select Parent Category (Optional) --</option>
+								</select>
+							</div>
+
+							<!-- Image -->
 							<div class="mb-3">
 								<label>Category Image</label>
 								<input type="file" name="imageFile" class="form-control" />
 							</div>
-							<br />
+
+							<!-- Buttons -->
 							<div class="d-flex gap-3">
-								<button type="submit" class="mb-3 col-4 btn btn-primary">Save</button>
-								<a asp-controller="Category" asp-action="Create" class=" mb-3 col-4  btn btn-secondary">Cancel</a>
+								<button type="submit" class="btn btn-primary col-4">
+									Save
+								</button>
+
+								<a asp-controller="Category"
+								   asp-action="Index"
+								   class="btn btn-secondary col-4">
+									Cancel
+								</a>
 							</div>
 						</div>
 					</form>

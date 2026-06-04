@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("REPL solution")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce7bcfbebd359075718a56cec1f8f0ecd9da7e28")]
 [assembly: System.Reflection.AssemblyProductAttribute("REPL solution")]
 [assembly: System.Reflection.AssemblyTitleAttribute("REPL solution")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

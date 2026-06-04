@@ -11,17 +11,17 @@ namespace REPL_solution.Data
         }
             public DbSet<Category> Categories {  get; set; }
 
+        public DbSet<Product> Products { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            modelBuilder.Entity<Category>()
+                .HasMany(c => c.Children)
+                .WithOne(c => c.Parent)
+                .HasForeignKey(c => c.ParentId)
+                .OnDelete(DeleteBehavior.Restrict);
+
             base.OnModelCreating(modelBuilder);
-            modelBuilder.Entity<Category>().HasData(
-                new Category { Id = 1, Name = "Category 1", Description = "Description for Category 1" },
-                new Category { Id = 2, Name = "Category 2", Description = "Description for Category 2" },
-                new Category { Id = 3, Name = "Category 3", Description = "Description for Category 3" }
-            );
         }
-
-
     }
 }
